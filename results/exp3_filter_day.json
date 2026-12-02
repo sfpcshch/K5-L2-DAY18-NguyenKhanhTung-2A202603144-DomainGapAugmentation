@@ -1,0 +1,83 @@
+{
+  "name": "exp3_filter_day",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Lọc ảnh mô phỏng chỉ giữ ban ngày trời quang (night=0, rain=0, fog=0) và loại 15 ảnh lỗi nhãn/cắt vật thể qua synth_exclude.txt (còn 97 ảnh) để giảm domain gap.",
+    "real": 1,
+    "synth": {
+      "count": 97,
+      "night": 0,
+      "rain": 0,
+      "fog": 0,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 97,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 40,
+  "labels": "bf6d37ef2afa",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 7,
+        "fp": 8,
+        "ap50": 23.8,
+        "recall": 29.2,
+        "precision": 46.7
+      },
+      "car": {
+        "support": 109,
+        "tp": 63,
+        "fp": 17,
+        "ap50": 63.8,
+        "recall": 57.8,
+        "precision": 78.8
+      },
+      "all": {
+        "support": 133,
+        "tp": 70,
+        "fp": 25,
+        "ap50": 43.8,
+        "recall": 52.6,
+        "precision": 73.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 2,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.0
+      }
+    }
+  }
+}

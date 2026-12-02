@@ -1,0 +1,10 @@
+{
+  "note": "Giảm số ảnh mô phỏng từ 200 xuống 100 để hạn chế nhiễu domain simulator mà vẫn giữ đa dạng lớp person.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,16 @@
+{
+  "note": "Lọc ảnh mô phỏng chỉ giữ ban ngày trời quang (night=0, rain=0, fog=0) và loại 15 ảnh lỗi nhãn/cắt vật thể qua synth_exclude.txt (còn 97 ảnh) để giảm domain gap.",
+  "real": 1,
+  "synth": {
+    "count": 97,
+    "night": 0,
+    "rain": 0,
+    "fog": 0,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

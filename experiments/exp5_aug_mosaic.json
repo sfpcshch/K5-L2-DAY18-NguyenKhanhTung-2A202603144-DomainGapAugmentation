@@ -1,0 +1,19 @@
+{
+  "note": "Giữ cấu hình exp4_aug_simple và bật thêm augmentation nâng cao (mosaic=1.0, mixup=0.1) để ghép chung ảnh thật với ảnh mô phỏng và tạo thêm cỡ vật thể nhỏ.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5,
+    "mosaic": 1.0,
+    "mixup": 0.1
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

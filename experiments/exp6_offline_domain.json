@@ -1,0 +1,27 @@
+{
+  "note": "Từ exp5_aug_mosaic, thêm biến đổi offline trên ảnh synthetic (chuyển phong cách fda từ real_train, dán thêm car/person cỡ nhỏ và làm mờ/nhiễu nhẹ) để thu hẹp domain gap bề mặt ảnh.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5,
+    "mosaic": 1.0,
+    "mixup": 0.1
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 2,
+    "paste_person": 2,
+    "blur": 0.5,
+    "noise": 6
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

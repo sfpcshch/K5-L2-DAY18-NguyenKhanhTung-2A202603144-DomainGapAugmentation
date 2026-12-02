@@ -1,0 +1,22 @@
+{
+  "note": "Bỏ dán vật thể offline và mixup để giảm false positive lớp person, tăng ảnh synth có xe lên 150 (min_car=1, exclude) kết hợp real=3, imgsz=640, mosaic và iterations=1200.",
+  "real": 3,
+  "synth": {
+    "count": 150,
+    "min_car": 1,
+    "exclude": "experiments/synth_exclude.txt"
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 10
+}

@@ -1,0 +1,89 @@
+{
+  "name": "exp10_unfreeze_clean_640",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giữ cấu hình sạch của exp9_clean_640 (không dán vật thể offline) nhưng mở đóng băng toàn bộ backbone (freeze=0) và tăng iterations=1400 để đối chiếu với freeze=10.",
+    "real": 3,
+    "synth": {
+      "count": 150,
+      "min_car": 1,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_h": 0.015,
+      "hsv_s": 0.5,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5,
+      "mosaic": 1.0
+    },
+    "offline": {},
+    "iterations": 1400,
+    "imgsz": 640,
+    "freeze": 0
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 150,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 141,
+  "labels": "bf6d37ef2afa",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 14,
+        "fp": 14,
+        "ap50": 41.7,
+        "recall": 58.3,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 109,
+        "tp": 68,
+        "fp": 9,
+        "ap50": 69.6,
+        "recall": 62.4,
+        "precision": 88.3
+      },
+      "all": {
+        "support": 133,
+        "tp": 82,
+        "fp": 23,
+        "ap50": 55.6,
+        "recall": 61.7,
+        "precision": 78.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 98.8,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 2,
+        "ap50": 99.2,
+        "recall": 93.8,
+        "precision": 95.7
+      }
+    }
+  }
+}
